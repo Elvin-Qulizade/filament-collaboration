@@ -1,6 +1,6 @@
 # Filament Collaboration
 
-[![Filament Collaboration: Google Docs-style editing for Filament](website/public/covers/default.png)](https://solutionforest.github.io/filament-collaboration/)
+<a href="https://solutionforest.github.io/filament-collaboration/"><img class="filament-hidden" src="https://raw.githubusercontent.com/solutionforest/filament-collaboration/main/website/public/covers/default.png" alt="Filament Collaboration: Google Docs-style editing for Filament"></a>
 
 [![Tests](https://github.com/solutionforest/filament-collaboration/actions/workflows/tests.yml/badge.svg)](https://github.com/solutionforest/filament-collaboration/actions/workflows/tests.yml)
 [![Chaos](https://github.com/solutionforest/filament-collaboration/actions/workflows/chaos.yml/badge.svg)](https://github.com/solutionforest/filament-collaboration/actions/workflows/chaos.yml)
@@ -19,9 +19,9 @@ Several people can open the same record and edit it together. Each person sees w
 
 You don't rebuild your forms. Add the plugin and a trait, and the forms you already have become live.
 
-**[Documentation](https://solutionforest.github.io/filament-collaboration/)** · **[One-minute tutorial video](docs/media/tutorial.mp4)** · **[Changelog](CHANGELOG.md)**
+**[Documentation](https://solutionforest.github.io/filament-collaboration/)** · **[One-minute tutorial video](https://raw.githubusercontent.com/solutionforest/filament-collaboration/main/docs/media/tutorial.mp4)** · **[Changelog](CHANGELOG.md)**
 
-![Three people editing one article: avatars in the header, and each person's name and caret on the field they are typing in](docs/media/live-editing.png)
+![Three people editing one article: avatars in the header, and each person's name and caret on the field they are typing in](https://raw.githubusercontent.com/solutionforest/filament-collaboration/main/docs/media/live-editing.png)
 
 ## Why
 
@@ -209,7 +209,7 @@ The full documentation is at **[solutionforest.github.io/filament-collaboration]
 
 The `demo/` folder is a complete Laravel app you can run in a few minutes: **Fieldnotes**, a small city magazine with a public blog and the Filament CMS its editors write it in. It comes with 18 articles by seven named authors, four static pages, categories, tags and 100 editors, so you can see how presence looks on a busy team. The content and the people are fictional; the covers are generated.
 
-![The Fieldnotes blog's home page: a featured article and recent articles with their covers](docs/media/public-home.png)
+![The Fieldnotes blog's home page: a featured article and recent articles with their covers](https://raw.githubusercontent.com/solutionforest/filament-collaboration/main/docs/media/public-home.png)
 
 ### Run it
 
@@ -231,19 +231,19 @@ The blog is at `/`. Open the CMS at `/admin` and sign in as `alice@example.test`
 
 | | |
 | --- | --- |
-| ![The people panel, listing everyone on the article](docs/media/people-panel.png) | ![The articles table, with avatars on each record someone has open](docs/media/resource-table.png) |
+| ![The people panel, listing everyone on the article](https://raw.githubusercontent.com/solutionforest/filament-collaboration/main/docs/media/people-panel.png) | ![The articles table, with avatars on each record someone has open](https://raw.githubusercontent.com/solutionforest/filament-collaboration/main/docs/media/resource-table.png) |
 
 **3. Leave a comment and restore a version.** Click the chat icon in the header. Comment on a field and `@mention` Bob; he gets a notification. Under **History**, restore an earlier version of the draft for everybody.
 
 | | |
 | --- | --- |
-| ![A comment on a field, with an @mention being picked](docs/media/comments.png) | ![The history list, with a version being restored](docs/media/history.png) |
+| ![A comment on a field, with an @mention being picked](https://raw.githubusercontent.com/solutionforest/filament-collaboration/main/docs/media/comments.png) | ![The history list, with a version being restored](https://raw.githubusercontent.com/solutionforest/filament-collaboration/main/docs/media/history.png) |
 
 **4. Find a colleague out of sight.** On a translated page, when Bob is in a field behind the closed **Publishing** tab, his initials show on the tab. Click **Follow**, and your page goes wherever he goes.
 
 | | |
 | --- | --- |
-| ![Bob's initials on the closed Publishing tab](docs/media/hidden-field.png) | ![Following Bob from field to field](docs/media/follow.png) |
+| ![Bob's initials on the closed Publishing tab](https://raw.githubusercontent.com/solutionforest/filament-collaboration/main/docs/media/hidden-field.png) | ![Following Bob from field to field](https://raw.githubusercontent.com/solutionforest/filament-collaboration/main/docs/media/follow.png) |
 
 **5. Edit two languages at once.** The blog's static pages, under **Pages**, have English and Chinese tabs. Each language has its own draft, so Alice and Bob can each work on one.
 
@@ -251,17 +251,17 @@ The blog is at `/`. Open the CMS at `/admin` and sign in as `alice@example.test`
 
 | | |
 | --- | --- |
-| ![A translated page: Bob in Chinese while Alice is in English](docs/media/translations.png) | ![TinyMCE and Quill, with each person's caret](docs/media/third-party-editors.png) |
+| ![A translated page: Bob in Chinese while Alice is in English](https://raw.githubusercontent.com/solutionforest/filament-collaboration/main/docs/media/translations.png) | ![TinyMCE and Quill, with each person's caret](https://raw.githubusercontent.com/solutionforest/filament-collaboration/main/docs/media/third-party-editors.png) |
 
 **7. Upload files and add tasks.** A file Alice uploads appears in Bob's form at once. Tasks she adds to an article's **Checklist** appear in Bob's open copy too.
 
 | | |
 | --- | --- |
-| ![A file uploaded by Alice, already in Bob's form](docs/media/live-uploads.png) | ![The Checklist relation manager, refreshed in Bob's copy](docs/media/relation-manager.png) |
+| ![A file uploaded by Alice, already in Bob's form](https://raw.githubusercontent.com/solutionforest/filament-collaboration/main/docs/media/live-uploads.png) | ![The Checklist relation manager, refreshed in Bob's copy](https://raw.githubusercontent.com/solutionforest/filament-collaboration/main/docs/media/relation-manager.png) |
 
 **8. Make your own component live.** The post composer and star rating come from `demo/packages/filament-widgets`. The [guide](docs/custom-components.md) builds them step by step.
 
-![A custom post composer and a star rating, both live](docs/media/custom-components.png)
+![A custom post composer and a star rating, both live](https://raw.githubusercontent.com/solutionforest/filament-collaboration/main/docs/media/custom-components.png)
 
 **More:**
 
@@ -271,7 +271,7 @@ The blog is at `/`. Open the CMS at `/admin` and sign in as `alice@example.test`
 
 | | |
 | --- | --- |
-| ![The quick-edit modal, with presence](docs/media/quick-edit.png) | ![Dark mode](docs/media/dark-mode.png) |
+| ![The quick-edit modal, with presence](https://raw.githubusercontent.com/solutionforest/filament-collaboration/main/docs/media/quick-edit.png) | ![Dark mode](https://raw.githubusercontent.com/solutionforest/filament-collaboration/main/docs/media/dark-mode.png) |
 
 ## With an AI assistant
 
